@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Slovenia & Venice Itinerary Map</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <style>
+    #map { height: 100vh; width: 100%; }
+  </style>
+</head>
+<body>
+<div id="map"></div>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+  var map = L.map('map').setView([46.0, 13.6], 8);
+  L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+    maxZoom: 18,
+    attribution: '&copy; OpenStreetMap contributors'
+  }).addTo(map);
+
+  var icon_stay = new L.Icon({
+    iconUrl: 'https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/images/marker-icon.png',
+    shadowUrl: 'https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/images/marker-shadow.png',
+    iconAnchor: [12, 41],
+    popupAnchor: [1, -34]
+  });
+  var icon_hike = icon_stay;
+  var icon_activity = icon_stay;
+  var icon_wine = icon_stay;
+  var icon_city = icon_stay;
+  var icon_default = icon_stay;
+
+  L.marker([45.4406403, 12.3046646], {icon: icon_stay}).addTo(map).bindPopup('<b>יום 4/6</b><br>לינה: Hampton Venice (לילה מעבר)<br><i>Hampton by Hilton Venice Isola Nuova, Venice, Italy</i>');
+L.marker([46.3639132, 14.0938069], {icon: icon_city}).addTo(map).bindPopup('<b>יום 5/6</b><br>בלד: הגעה + טיול סביב האגם<br><i>Lake Bled, Slovenia</i>');
+L.marker([46.3986171, 14.0927482], {icon: icon_hike}).addTo(map).bindPopup('<b>יום 5/6</b><br>Vintgar Gorge – קניון קל<br><i>Vintgar Gorge, Podhom, Slovenia</i>');
+L.marker([46.3568717, 14.0823832], {icon: icon_hike}).addTo(map).bindPopup('<b>יום 6/6</b><br>תצפית Mala Osojnica / Ojstrica<br><i>Mala Osojnica viewpoint, Bled, Slovenia</i>');
+L.marker([46.3563397, 13.6144183], {icon: icon_stay}).addTo(map).bindPopup('<b>יום 7/6</b><br>בובץ - לינה + יציאה לרפטינג<br><i>Bovec, Slovenia</i>');
+L.marker([46.3239296, 13.5650522], {icon: icon_activity}).addTo(map).bindPopup('<b>יום 7/6</b><br>רפטינג נהר Soča<br><i>Soca River, Bovec, Slovenia</i>');
+L.marker([46.3036788, 13.6817821], {icon: icon_hike}).addTo(map).bindPopup('<b>יום 8/6</b><br>יציאה לטרק Lake Krn<br><i>Dom dr. Klementa Juga, Lepena, Slovenia</i>');
+L.marker([46.318924, 13.4896555], {icon: icon_hike}).addTo(map).bindPopup('<b>יום 9/6</b><br>מפל Boka + מסלול Soča קצר<br><i>Boka Waterfall, Slovenia</i>');
+L.marker([45.7165194, 13.8826249], {icon: icon_stay}).addTo(map).bindPopup('<b>יום 11/6</b><br>Hotel Grahor – בסיס לקארסט<br><i>Hotel Grahor, Dane pri Sežani, Slovenia</i>');
+L.marker([45.7091799, 13.8730989], {icon: icon_hike}).addTo(map).bindPopup('<b>יום 11/6</b><br>טיול קצר/ריצה באזור Sežana<br><i>Sežana, Slovenia</i>');
+L.marker([45.6620663, 13.98448], {icon: icon_activity}).addTo(map).bindPopup('<b>יום 12/6</b><br>Škocjan Caves – מערות קארסט<br><i>Skocjan Caves, Matavun, Slovenia</i>');
+L.marker([45.7936505, 14.2911301], {icon: icon_hike}).addTo(map).bindPopup('<b>יום 12/6</b><br>Rakov Škocjan – מסלול גשרים טבעיים<br><i>Rakov Skocjan, Rakek, Slovenia</i>');
+L.marker([45.6920511, 14.0555635], {icon: icon_hike}).addTo(map).bindPopup('<b>יום 13/6</b><br>Vremščica – טרק פסגה רגוע<br><i>Vremscica, Slovenia</i>');
+L.marker([45.4385739, 12.319339], {icon: icon_city}).addTo(map).bindPopup('<b>יום 13/6</b><br>ונציה – לילה רומנטי אחרון<br><i>Santa Croce, Venice, Italy</i>');
+</script>
+</body>
+</html>
